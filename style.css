@@ -1,0 +1,90 @@
+body {
+    background: linear-gradient(135deg, #0f0f0f, #1a1a2e);
+    font-family: 'Montserrat', sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+/* CONTAINER */
+#cronometro {
+    background: #0a0a0a;
+    padding: 40px 60px;
+    border-radius: 20px;
+    border: 2px solid #ffffff;
+    box-shadow: 0 0 20px #ffffff, 0 0 60px rgba(255, 255, 255, 0.2);
+    text-align: center;
+}
+
+/* TEMPO */
+#cronometro {
+    font-size: 65px;
+    color: #ffffff;
+    letter-spacing: 4px;
+    text-shadow: 0 0 10px #ffffff, 0 0 30px #ffffff;
+}
+
+/* BOTÕES */
+button {
+    margin: 20px 10px 0;
+    padding: 12px 25px;
+    border-radius: 10px;
+    border: 2px solid transparent;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    background: transparent;
+    color: #fff;
+    transition: 0.3s;
+}
+
+/* INICIAR */
+#iniciar {
+    border-color: #00ff88;
+    color: #00ff88;
+}
+
+#iniciar:hover {
+    background: #00ff88;
+    color: #000;
+    box-shadow: 0 0 15px #00ff88;
+}
+
+/* PAUSAR */
+#pausar {
+    border-color: #ff3b3b;
+    color: #ff3b3b;
+}
+
+#pausar:hover {
+    background: #ff3b3b;
+    color: #000;
+    box-shadow: 0 0 15px #ff3b3b;
+}
+
+/* RESETAR */
+#resetar {
+    border-color: #aaa;
+    color: #aaa;
+}
+
+#resetar:hover {
+    background: #aaa;
+    color: #000;
+    box-shadow: 0 0 15px #aaa;
+}
+
+/* ANIMAÇÃO GLOW */
+@keyframes glow {
+    from {
+        text-shadow: 0 0 10px #00f7ff;
+    }
+    to {
+        text-shadow: 0 0 25px #00f7ff, 0 0 50px #00f7ff;
+    }
+}
+
+#cronometro {
+    animation: glow 1s infinite alternate;
+}
